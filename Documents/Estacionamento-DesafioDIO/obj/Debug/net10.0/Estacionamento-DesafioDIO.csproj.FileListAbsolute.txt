@@ -1,0 +1,14 @@
+C:\Users\user\Documents\Estacionamento-DesafioDIO\bin\Debug\net10.0\Estacionamento-DesafioDIO.exe
+C:\Users\user\Documents\Estacionamento-DesafioDIO\bin\Debug\net10.0\Estacionamento-DesafioDIO.deps.json
+C:\Users\user\Documents\Estacionamento-DesafioDIO\bin\Debug\net10.0\Estacionamento-DesafioDIO.runtimeconfig.json
+C:\Users\user\Documents\Estacionamento-DesafioDIO\bin\Debug\net10.0\Estacionamento-DesafioDIO.dll
+C:\Users\user\Documents\Estacionamento-DesafioDIO\bin\Debug\net10.0\Estacionamento-DesafioDIO.pdb
+C:\Users\user\Documents\Estacionamento-DesafioDIO\obj\Debug\net10.0\Estacionamento-DesafioDIO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\Estacionamento-DesafioDIO\obj\Debug\net10.0\Estacionamento-DesafioDIO.AssemblyInfoInputs.cache
+C:\Users\user\Documents\Estacionamento-DesafioDIO\obj\Debug\net10.0\Estacionamento-DesafioDIO.AssemblyInfo.cs
+C:\Users\user\Documents\Estacionamento-DesafioDIO\obj\Debug\net10.0\Estacionamento-DesafioDIO.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\Estacionamento-DesafioDIO\obj\Debug\net10.0\Estacionamento-DesafioDIO.dll
+C:\Users\user\Documents\Estacionamento-DesafioDIO\obj\Debug\net10.0\refint\Estacionamento-DesafioDIO.dll
+C:\Users\user\Documents\Estacionamento-DesafioDIO\obj\Debug\net10.0\Estacionamento-DesafioDIO.pdb
+C:\Users\user\Documents\Estacionamento-DesafioDIO\obj\Debug\net10.0\Estacionamento-DesafioDIO.genruntimeconfig.cache
+C:\Users\user\Documents\Estacionamento-DesafioDIO\obj\Debug\net10.0\ref\Estacionamento-DesafioDIO.dll
